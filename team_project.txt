@@ -1,3 +1,6 @@
 Team project
 
 Version 1.0  on main!
+
+// these changes took in main place. 
+Feature B implemented!!! 
