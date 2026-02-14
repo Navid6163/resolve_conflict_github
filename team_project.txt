@@ -6,3 +6,10 @@ Version 1.0  on main!
 Feature A implemented!
 // these changes took in main place. 
 Feature B implemented!!! 
+
+
+// these changes have been added in the rebase branch!
+
+Feature C implemented!!!
+
+now every changes should be seen on main!
